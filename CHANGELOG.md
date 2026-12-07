@@ -3,6 +3,13 @@
 All notable changes to FullHouse are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-12-07
+
+### Added
+
+- Ready for game update 0.4.8 (also runs on 0.4.7).
+- Texts follow the game language: German, French, Spanish, Italian, Portuguese, Japanese and Chinese.
+
 ## [1.1.0] - 2026-08-03
 
 ### Fixed
