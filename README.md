@@ -14,7 +14,7 @@
 ![Status](https://img.shields.io/badge/status-working-brightgreen)
 [![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/fullhouse.svg)](https://polyfill.doomods.com/mod/fullhouse)
 
-[![MLVScan FullHouse.dll](https://mlvscan.com/attestations/att_xkvyxfDJ_TN7-1i4gNIyIoAk/badge.svg)](https://mlvscan.com/attestations/att_xkvyxfDJ_TN7-1i4gNIyIoAk)
+[![MLVScan FullHouse.dll](https://mlvscan.com/attestations/att_ZYJ0Wu1YG598J7n-g8d5eiLa/badge.svg)](https://mlvscan.com/attestations/att_ZYJ0Wu1YG598J7n-g8d5eiLa)
 
 ## Features
 
