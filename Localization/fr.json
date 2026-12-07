@@ -1,0 +1,5 @@
+{
+  "Max lobby players": "Joueurs max. du lobby",
+  "Maximum co-op players FullHouse seats (2-250). Values above 32 are unsupported and may destabilise the game.": "Nombre maximum de joueurs coop pour les places de FullHouse (2-250). Les valeurs au-dessus de 32 ne sont pas prises en charge et peuvent déstabiliser le jeu.",
+  "Lobby ({0}/{1})": "Lobby ({0}/{1})"
+}
