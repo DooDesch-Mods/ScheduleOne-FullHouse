@@ -1,0 +1,5 @@
+{
+  "Max lobby players": "ロビーの最大人数",
+  "Maximum co-op players FullHouse seats (2-250). Values above 32 are unsupported and may destabilise the game.": "FullHouseの座席数に合わせた最大協力プレイ人数（2～250）。32を超える値はサポートされておらず、ゲームが不安定になる場合があります。",
+  "Lobby ({0}/{1})": "ロビー（{0}/{1}）"
+}

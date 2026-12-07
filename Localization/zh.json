@@ -1,0 +1,5 @@
+{
+  "Max lobby players": "大厅最大人数",
+  "Maximum co-op players FullHouse seats (2-250). Values above 32 are unsupported and may destabilise the game.": "FullHouse 座位的最大联机玩家数（2-250）。超过 32 的值不受支持，可能导致游戏不稳定。",
+  "Lobby ({0}/{1})": "大厅（{0}/{1}）"
+}

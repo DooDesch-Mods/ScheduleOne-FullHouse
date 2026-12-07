@@ -60,6 +60,14 @@
     <Compile Remove="Workspace/**/*.cs" />
   </ItemGroup>
 
+  <!-- Shared gettext-style localization (DooDesch.Localization.L10n), linked source plus embedded Localization/<code>.json.
+       MUST come after the Workspace Remove above. FULLHOUSE_L10N switches the engine's player text to L10n.T; it is only
+       set when the props file exists, so a contributor build without Workspace still compiles with English text. -->
+  <Import Project="$(WorkspaceLibPath)/../build/L10n.props" Condition="Exists('$(WorkspaceLibPath)/../build/L10n.props')" />
+  <PropertyGroup Condition="'$(DooDeschL10nImported)' == 'true'">
+    <DefineConstants>$(DefineConstants);FULLHOUSE_L10N</DefineConstants>
+  </PropertyGroup>
+
   <!-- The engine is a single shared source file from the public Stash repo (also linked into SideHustle via
        Stash/build/FullHouse.props). Local: Stash is a sibling (../Stash). CI checks it out as a subfolder (./Stash). -->
   <ItemGroup>
