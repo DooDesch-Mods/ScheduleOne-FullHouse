@@ -45,6 +45,9 @@
          and gets ../Stash/lib. Prefer Workspace when present, else fall back to Stash. Override with -p:WorkspaceLibPath=... -->
     <WorkspaceLibPath Condition="'$(WorkspaceLibPath)' == '' and Exists('$(MSBuildThisFileDirectory)../Workspace/lib')">$(MSBuildThisFileDirectory)../Workspace/lib</WorkspaceLibPath>
     <WorkspaceLibPath Condition="'$(WorkspaceLibPath)' == ''">$(MSBuildThisFileDirectory)../Stash/lib</WorkspaceLibPath>
+    <!-- Override with -p:StashDir=<folder> to build against another Stash checkout (a worktree). -->
+    <StashDir Condition="'$(StashDir)' == ''">$(MSBuildThisFileDirectory)../Stash/</StashDir>
+    <StashRoot>$([MSBuild]::EnsureTrailingSlash('$(StashDir)'))</StashRoot>
     <GameManagedPath>$(WorkspaceLibPath)/il2cpp/game</GameManagedPath>
     <MelonLoaderPath>$(WorkspaceLibPath)/il2cpp/melonloader</MelonLoaderPath>
   </PropertyGroup>
@@ -60,7 +63,7 @@
   <!-- The engine is a single shared source file from the public Stash repo (also linked into SideHustle via
        Stash/build/FullHouse.props). Local: Stash is a sibling (../Stash). CI checks it out as a subfolder (./Stash). -->
   <ItemGroup>
-    <Compile Include="$(MSBuildThisFileDirectory)../Stash/fullhouse/FullHouse.cs" Link="FullHouse.cs" Condition="Exists('$(MSBuildThisFileDirectory)../Stash/fullhouse/FullHouse.cs')" />
+    <Compile Include="$(StashRoot)fullhouse/FullHouse.cs" Link="FullHouse.cs" Condition="Exists('$(StashRoot)fullhouse/FullHouse.cs')" />
     <Compile Include="$(MSBuildThisFileDirectory)Stash/fullhouse/FullHouse.cs" Link="FullHouse.cs" Condition="Exists('$(MSBuildThisFileDirectory)Stash/fullhouse/FullHouse.cs')" />
   </ItemGroup>
 
