@@ -2,6 +2,8 @@
 
 > 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/fullhouse](https://support.doodesch.de/fullhouse).
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-FullHouse/releases/latest).
+
 📖 **Documentation:** [docs.doodesch.de/mods/fullhouse/](https://docs.doodesch.de/mods/fullhouse/)
 
 > Vanilla Schedule I caps co-op at 4 players. FullHouse raises that cap so more friends can join the same
